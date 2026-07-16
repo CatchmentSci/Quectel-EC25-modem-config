@@ -14,7 +14,7 @@ The setup uses:
 
 The final configuration deliberately does **not** use `qmi-proxy`, ModemManager, or NetworkManager to control the cellular interface.
 
-> Replace all values written as `<PLACEHOLDER>` with settings supplied by your mobile network. Never commit SIM PINs, APN passwords, private keys, private IP addresses, or remote-access credentials to a public repository.
+> Replace all values written as `<PLACEHOLDER>` with settings supplied by your mobile network. 
 
 ---
 
