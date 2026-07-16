@@ -400,10 +400,10 @@ Do not continue to automatic startup until the manual profile-based connection w
 
 ## 9. Install the connection manager
 
-Place the manager script in the repository as:
+Download the manager script from the repository, and save in Downloads folder as:
 
 ```text
-scripts/sixfab-qmi-manager
+/Downloads/sixfab-qmi-manager
 ```
 
 Install it:
@@ -413,7 +413,7 @@ sudo install \
   -o root \
   -g root \
   -m 750 \
-  scripts/sixfab-qmi-manager \
+  /Downloads/sixfab-qmi-manager \
   /usr/local/sbin/sixfab-qmi-manager
 ```
 
@@ -810,17 +810,6 @@ Poor radio conditions can cause packet loss or temporary bearer interruption eve
 
 ## Security and public-repository guidance
 
-Do not publish:
-
-- APN usernames or passwords
-- SIM PIN or PUK values
-- modem IMEI or SIM ICCID
-- private or carrier-assigned IP addresses from logs
-- Tailscale, VPN or SSH credentials
-- hostnames that identify a private deployment
-- private keys
-- full modem profile dumps containing credentials
-
 Recommended practices:
 
 - keep `/etc/qmi-network.conf` owned by `root`;
@@ -870,7 +859,3 @@ The final configuration has been exercised through manual disconnects, modem res
 Observed isolated single-packet losses did not trigger unnecessary recovery. A brief sustained interruption was automatically repaired by one controlled packet-session reconnect, without requiring a modem reset.
 
 ---
-
-## Licence
-
-Add the licence appropriate for your repository and project.
